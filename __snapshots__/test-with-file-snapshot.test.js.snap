@@ -1,0 +1,7 @@
+// Vitest Snapshot v1, https://vitest.dev/guide/snapshot.html
+
+exports[`expect.soft with file snapshots > mixed file snapshots and regular snapshots with expect.soft > inline-snapshot 1`] = `
+{
+  "test": "value",
+}
+`;

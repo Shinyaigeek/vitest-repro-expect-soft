@@ -1,0 +1,33 @@
+// Vitest Snapshot v1, https://vitest.dev/guide/snapshot.html
+
+exports[`expect.soft with snapshots (reproducing issue #8673) > demonstrates the bug: expect.soft does not work with toMatchSnapshot 1`] = `
+{
+  "time": 2025-10-12T04:56:05.149Z,
+}
+`;
+
+exports[`expect.soft with snapshots (reproducing issue #8673) > mixed assertions: regular soft assertions vs snapshot soft assertions 1`] = `
+{
+  "dynamic": 2025-10-12T04:56:05.151Z,
+}
+`;
+
+exports[`expect.soft with snapshots (reproducing issue #8673) > shows the problem with multiple snapshot assertions > dynamic-timestamp 1`] = `
+{
+  "timestamp": 1760244965150,
+}
+`;
+
+exports[`expect.soft with snapshots (reproducing issue #8673) > shows the problem with multiple snapshot assertions > nested-time 1`] = `
+{
+  "nested": {
+    "time": "2025-10-12T04:56:05.150Z",
+  },
+}
+`;
+
+exports[`expect.soft with snapshots (reproducing issue #8673) > shows the problem with multiple snapshot assertions > random-value 1`] = `
+{
+  "random": 0.9336579950787545,
+}
+`;
